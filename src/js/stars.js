@@ -5,6 +5,7 @@ export function Stars(){
             style.id = styleId;
             style.textContent = `
                 .stars {
+                    z-index: -1;
                     position: absolute;
                     width: 2px;
                     height: 2px;
@@ -22,7 +23,7 @@ export function Stars(){
             document.head.appendChild(style);
         };
 
-        const starContainer = document.body; // Atau gunakan elemen lain sebagai container
+        const starContainer = document.getElementById('hero'); // Atau gunakan elemen lain sebagai container
         const numStars = 300; // Jumlah bintang
 
         for (let i = 0; i < numStars; i++) {

@@ -1,8 +1,30 @@
-/node_modules
-/.vscode
-# /dist
-# /build
-# /.cache
-# /.parcel-cache
-# .DS_Store
-# *.log
+node_modules/
+
+# Editor
+.vscode/
+
+# Build outputs
+dist/
+build/
+
+# Caches
+.cache/
+.parcel-cache/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Optional: Tailwind generated output (keep tracked if you deploy static files directly)
+src/css/style.css
