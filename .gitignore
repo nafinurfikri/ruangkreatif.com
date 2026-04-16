@@ -1,0 +1,8 @@
+/node_modules
+/.vscode
+# /dist
+# /build
+# /.cache
+# /.parcel-cache
+# .DS_Store
+# *.log
